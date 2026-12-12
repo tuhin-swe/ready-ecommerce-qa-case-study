@@ -1,5 +1,8 @@
+# local only: the privacy scan and its private word list are never published
 .privacy-terms
+scripts/
 .venv/
 __pycache__/
 .pytest_cache/
 artifacts/
+.DS_Store
