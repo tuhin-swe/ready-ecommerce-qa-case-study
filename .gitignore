@@ -1,0 +1,5 @@
+.privacy-terms
+.venv/
+__pycache__/
+.pytest_cache/
+artifacts/

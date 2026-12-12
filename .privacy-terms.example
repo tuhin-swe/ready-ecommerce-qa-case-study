@@ -1,0 +1,6 @@
+# One term per line. Copy to .privacy-terms (git-ignored) and fill in:
+# company name, client name, product/brand names, repo names, domains,
+# test account emails, people's names, spreadsheet ids, server IPs.
+ExampleCompany
+ExampleClient
+example-client.com
